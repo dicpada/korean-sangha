@@ -20,7 +20,8 @@
   --navy:#2E3A57;--navy-deep:#1F2A42;
 }
 *{box-sizing:border-box;margin:0;padding:0;}
-body{background:var(--bg);color:var(--t);font-family:'Source Serif 4','Noto Serif KR',serif;min-height:100vh;}
+body{background:var(--bg);color:var(--t);font-family:'Source Serif 4','Noto Serif KR',serif;min-height:100vh;overflow-x:hidden;}
+html{overflow-x:hidden;}
 
 /* HERO HEADER */
 .hero{background:#fff;padding:0;position:sticky;top:0;z-index:100;}
@@ -343,8 +344,9 @@ body{background:var(--bg);color:var(--t);font-family:'Source Serif 4','Noto Seri
   .grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px;}
   .grid-wrap{padding:16px 20px 40px;}
   .hero{position:static;}
-  .list-header{position:static;}
+  .list-header{position:static;top:auto;}
 }
+
 </style>
 </head>
 <body>
